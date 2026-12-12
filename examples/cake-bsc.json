@@ -1,0 +1,70 @@
+{
+  "token": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+  "chain": "bsc",
+  "chainName": "BNB Smart Chain",
+  "rpc": "https://bsc-dataseed.binance.org",
+  "checkedAt": "2026-12-12T05:23:47.837Z",
+  "isContract": true,
+  "bytecodeBytes": 7285,
+  "name": "PancakeSwap Token",
+  "symbol": null,
+  "decimals": 18,
+  "totalSupply": "6068218007751051201610995531",
+  "totalSupplyFormatted": "6068218007.75",
+  "owner": "0x73feaa1ee314f8c655e354234017be2193c9e24e",
+  "hasOwner": true,
+  "ownerRenounced": false,
+  "powers": [
+    {
+      "id": "mint",
+      "label": "mint new supply",
+      "severity": "high",
+      "signatures": [
+        "mint(address,uint256)",
+        "mint(uint256)"
+      ]
+    },
+    {
+      "id": "ownership",
+      "label": "ownership controls",
+      "severity": "info",
+      "signatures": [
+        "transferOwnership(address)",
+        "renounceOwnership()"
+      ]
+    }
+  ],
+  "pair": "0x0ed7e52944161450477ee417de9cd3a859b14fd0",
+  "hasPair": true,
+  "liquidity": {
+    "nativeReserve": "15073256626127750658367",
+    "nativeReserveFormatted": "15073.256626",
+    "nativeSymbol": "BNB",
+    "tokenReserve": "4983382214681020917847500",
+    "tokenReserveFormatted": "4983382.21"
+  },
+  "simulation": {
+    "ok": true,
+    "stage": 0,
+    "amountNative": "0.05",
+    "nativeSymbol": "BNB",
+    "expectedBought": "16489161680525786119",
+    "bought": "16489161680525786119",
+    "expectedEthBack": "49750313324107919",
+    "ethBack": "49750313324107919",
+    "ethBackFormatted": "0.04975",
+    "buyTaxBps": 0,
+    "buyTaxPercent": 0,
+    "sellTaxBps": 0,
+    "sellTaxPercent": 0
+  },
+  "verdict": {
+    "level": "SAFE",
+    "score": 88,
+    "reasons": [
+      "SIMULATED sell worked, sell tax 0%",
+      "SIMULATED buy worked, buy tax 0%",
+      "owner is active and bytecode contains owner powers: mint"
+    ]
+  }
+}
