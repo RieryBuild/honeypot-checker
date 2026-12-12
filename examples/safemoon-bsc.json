@@ -1,0 +1,60 @@
+{
+  "token": "0x8076c74c5e3f5852037f31ff0093eeb8c8add8d3",
+  "chain": "bsc",
+  "chainName": "BNB Smart Chain",
+  "rpc": "https://bsc-dataseed1.bnbchain.org",
+  "checkedAt": "2026-12-12T05:26:35.556Z",
+  "rpcFallbackUsed": true,
+  "isContract": true,
+  "bytecodeBytes": 20013,
+  "name": "SafeMoon",
+  "symbol": "SAFEMOON",
+  "decimals": 9,
+  "totalSupply": "1000000000000000000000000",
+  "totalSupplyFormatted": "1000000000000000",
+  "owner": "0x0da844e89760c95cde3f7cf6df1e76182ffde66d",
+  "hasOwner": true,
+  "ownerRenounced": false,
+  "powers": [
+    {
+      "id": "ownership",
+      "label": "ownership controls",
+      "severity": "info",
+      "signatures": [
+        "transferOwnership(address)",
+        "renounceOwnership()"
+      ]
+    }
+  ],
+  "pair": "0xff3dd404afba451328de089424c74685bf0a43c9",
+  "hasPair": true,
+  "liquidity": {
+    "nativeReserve": "388931907379083324",
+    "nativeReserveFormatted": "0.388931",
+    "nativeSymbol": "BNB",
+    "tokenReserve": "15990383574711025499595",
+    "tokenReserveFormatted": "15990383574711.02"
+  },
+  "simulation": {
+    "ok": true,
+    "stage": 2,
+    "amountNative": "0.05",
+    "nativeSymbol": "BNB",
+    "expectedBought": "1817474536925960712029",
+    "bought": "1",
+    "expectedEthBack": "0",
+    "ethBack": "0",
+    "ethBackFormatted": "0",
+    "buyTaxBps": 9999,
+    "buyTaxPercent": 99.99,
+    "sellTaxBps": null,
+    "sellTaxPercent": null
+  },
+  "verdict": {
+    "level": "HONEYPOT",
+    "score": 0,
+    "reasons": [
+      "SIMULATED sell reverted: you can buy but cannot sell (classic honeypot)"
+    ]
+  }
+}
