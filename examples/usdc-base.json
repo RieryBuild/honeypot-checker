@@ -1,0 +1,51 @@
+{
+  "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+  "chain": "base",
+  "chainName": "Base",
+  "rpc": "https://mainnet.base.org",
+  "checkedAt": "2026-12-12T05:25:32.439Z",
+  "isContract": true,
+  "bytecodeBytes": 1852,
+  "name": "USD Coin",
+  "symbol": "USDC",
+  "decimals": 6,
+  "totalSupply": "4117055777763376",
+  "totalSupplyFormatted": "4117055777.76",
+  "owner": "0x3abd6f64a422225e61e435bae41db12096106df7",
+  "hasOwner": true,
+  "ownerRenounced": false,
+  "powers": [],
+  "pair": "0x88a43bbdf9d098eec7bceda4e2494615dfd9bb9c",
+  "hasPair": true,
+  "liquidity": {
+    "nativeReserve": "357483071809288538648",
+    "nativeReserveFormatted": "357.483071",
+    "nativeSymbol": "ETH",
+    "tokenReserve": "521449206783",
+    "tokenReserveFormatted": "521449.2"
+  },
+  "simulation": {
+    "ok": true,
+    "stage": 0,
+    "amountNative": "0.01",
+    "nativeSymbol": "ETH",
+    "expectedBought": "14542516",
+    "bought": "14542516",
+    "expectedEthBack": "9940091070738746",
+    "ethBack": "9940091070738746",
+    "ethBackFormatted": "0.00994",
+    "buyTaxBps": 0,
+    "buyTaxPercent": 0,
+    "sellTaxBps": 0,
+    "sellTaxPercent": 0
+  },
+  "verdict": {
+    "level": "SAFE",
+    "score": 95,
+    "reasons": [
+      "SIMULATED sell worked, sell tax 0%",
+      "SIMULATED buy worked, buy tax 0%",
+      "owner is active, no high-risk owner powers found in bytecode"
+    ]
+  }
+}
