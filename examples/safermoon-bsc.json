@@ -1,0 +1,60 @@
+{
+  "token": "0xa656f993bd14b2b59a28d1e610476ad18849b107",
+  "chain": "bsc",
+  "chainName": "BNB Smart Chain",
+  "rpc": "https://bsc-dataseed.binance.org",
+  "checkedAt": "2026-12-12T05:24:11.931Z",
+  "isContract": true,
+  "bytecodeBytes": 22697,
+  "name": "SaferMoon",
+  "symbol": "SAFERMOON",
+  "decimals": null,
+  "totalSupply": "1000000000000000000000000",
+  "owner": "0xaaddb5e7c557a3930f9771155287fd14ee7fdc11",
+  "hasOwner": true,
+  "ownerRenounced": false,
+  "powers": [
+    {
+      "id": "ownership",
+      "label": "ownership controls",
+      "severity": "info",
+      "signatures": [
+        "transferOwnership(address)",
+        "renounceOwnership()"
+      ]
+    }
+  ],
+  "pair": "0x38b5cc18a8ab19d87cd8248a9155dfd442ca321c",
+  "hasPair": true,
+  "liquidity": {
+    "nativeReserve": "459789687080309913238",
+    "nativeReserveFormatted": "459.789687",
+    "nativeSymbol": "BNB",
+    "tokenReserve": "668940557899493761598467",
+    "tokenReserveFormatted": null
+  },
+  "simulation": {
+    "ok": true,
+    "stage": 0,
+    "amountNative": "0.05",
+    "nativeSymbol": "BNB",
+    "expectedBought": "72554458286062844479",
+    "bought": "65299728067317373356",
+    "expectedEthBack": "44776280643214079",
+    "ethBack": "40299044985507112",
+    "ethBackFormatted": "0.040299",
+    "buyTaxBps": 999,
+    "buyTaxPercent": 9.99,
+    "sellTaxBps": 999,
+    "sellTaxPercent": 9.99
+  },
+  "verdict": {
+    "level": "CAUTION",
+    "score": 70,
+    "reasons": [
+      "SIMULATED sell tax: 9.99%",
+      "SIMULATED buy tax: 9.99%",
+      "owner is active, no high-risk owner powers found in bytecode"
+    ]
+  }
+}
