@@ -1,0 +1,61 @@
+{
+  "token": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+  "chain": "eth",
+  "chainName": "Ethereum",
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "checkedAt": "2026-12-12T05:25:16.250Z",
+  "isContract": true,
+  "bytecodeBytes": 4517,
+  "name": "Pepe",
+  "symbol": "PEPE",
+  "decimals": 18,
+  "totalSupply": "420689899644011345266333139582774",
+  "totalSupplyFormatted": "420689899644011.34",
+  "owner": "0x0000000000000000000000000000000000000000",
+  "hasOwner": true,
+  "ownerRenounced": true,
+  "powers": [
+    {
+      "id": "ownership",
+      "label": "ownership controls",
+      "severity": "info",
+      "signatures": [
+        "transferOwnership(address)",
+        "renounceOwnership()"
+      ]
+    }
+  ],
+  "pair": "0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+  "hasPair": true,
+  "liquidity": {
+    "nativeReserve": "7551199684299321032213",
+    "nativeReserveFormatted": "7551.199684",
+    "nativeSymbol": "ETH",
+    "tokenReserve": "3006140821851194134823929038870",
+    "tokenReserveFormatted": "3006140821851.19"
+  },
+  "simulation": {
+    "ok": true,
+    "stage": 0,
+    "amountNative": "0.01",
+    "nativeSymbol": "ETH",
+    "expectedBought": "3969062622541824290751882",
+    "bought": "3969062622541824290751882",
+    "expectedEthBack": "9940090078862966",
+    "ethBack": "9940090078862966",
+    "ethBackFormatted": "0.00994",
+    "buyTaxBps": 0,
+    "buyTaxPercent": 0,
+    "sellTaxBps": 0,
+    "sellTaxPercent": 0
+  },
+  "verdict": {
+    "level": "SAFE",
+    "score": 100,
+    "reasons": [
+      "SIMULATED sell worked, sell tax 0%",
+      "SIMULATED buy worked, buy tax 0%",
+      "ownership renounced (owner is zero/dead address)"
+    ]
+  }
+}
